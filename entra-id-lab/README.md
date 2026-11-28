@@ -1,4 +1,3 @@
-
 # NorthStar Behavioral Health — Microsoft Entra ID Lab
 
 ## Project Overview
