@@ -9,30 +9,6 @@ Microsoft Entra ID.
 This lab demonstrates practical identity administration,
 group-based access management, least privilege, and
 security audit investigation.
-
-## Microsoft Entra ID — Enterprise IAM Administration
-
-An enterprise identity administration lab simulating
-healthcare employee onboarding and access management.
-
-### Completed Capabilities
-
-- Employee identity provisioning
-- Cloud-based security group administration
-- Group membership assignment and verification
-- Least privilege implementation concepts
-- Microsoft Entra audit log investigation
-- Sanitized security evidence documentation
-
-### Documentation and Evidence
-
-[View Microsoft Entra ID Lab](./entra-id-lab/README.md)
-
-### Current Development
-
-- Identity lifecycle management (Joiner, Mover, Leaver)
-- Microsoft SC-300 certification preparation
-- Identity governance and access automation
   
 ## Environment
 
