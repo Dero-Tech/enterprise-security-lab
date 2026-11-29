@@ -111,6 +111,31 @@ to receive HTTP 200 for the same endpoint.
 **Testing status:** Manually verified using FastAPI
 Swagger UI with fictional test accounts.
 
+## Microsoft Entra ID — Enterprise IAM Administration
+
+An enterprise identity administration lab simulating
+employee onboarding and access management for NorthStar
+Behavioral Health, a fictional healthcare organization.
+
+### Completed Capabilities
+
+- Employee identity provisioning
+- Cloud-based security group administration
+- Group membership assignment and verification
+- Least privilege principles
+- Microsoft Entra ID audit log investigation
+- Sanitized security evidence documentation
+
+### Documentation and Evidence
+
+[View Microsoft Entra ID Lab](./entra-id-lab/README.md)
+
+### Current Development
+
+- Identity lifecycle management (Joiner, Mover, Leaver)
+- Microsoft SC-300 certification preparation
+- Identity governance and access automation
+  
   ### Planned improvements
 - Automated authentication and RBAC testing
 - Audit logging
